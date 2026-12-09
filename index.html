@@ -1,0 +1,1677 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Navya - Academic and Research Portfolio, Ph.D. Scholar">
+
+    <title>Navya | Academic & Research Portfolio</title>
+
+    <style>
+
+        :root {
+            --primary: #173b70;
+            --secondary: #245d96;
+            --accent: #148478;
+            --background: #f4f7fb;
+            --white: #ffffff;
+            --text: #26334a;
+            --muted: #64748b;
+            --border: #dfe7f0;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 120px;
+        }
+
+        body {
+            margin: 0;
+            background: var(--background);
+            color: var(--text);
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.8;
+        }
+
+        /* NAVIGATION */
+
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: white;
+            padding: 18px 6%;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+        }
+
+        .brand {
+            font-family: Georgia, serif;
+            font-size: 30px;
+            font-weight: bold;
+            color: var(--primary);
+        }
+
+        nav {
+            display: flex;
+            gap: 24px;
+            flex-wrap: wrap;
+            margin-top: 10px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #475569;
+            font-size: 15px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--secondary);
+        }
+
+        .accent-line {
+            height: 7px;
+            background: linear-gradient(
+                90deg,
+                #2549ad,
+                #148478
+            );
+        }
+
+        /* HERO SECTION */
+
+        header {
+            padding: 80px 20px;
+            text-align: center;
+            background: linear-gradient(
+                125deg,
+                #edf4ff,
+                #ffffff,
+                #e9f6f5
+            );
+        }
+
+        .profile-avatar {
+            height: 115px;
+            width: 115px;
+            margin: auto;
+            border-radius: 50%;
+            background: var(--primary);
+            color: white;
+            font-family: Georgia, serif;
+            font-size: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 6px solid white;
+            box-shadow: 0 8px 25px #173b7020;
+        }
+
+        .overline {
+            color: var(--accent);
+            letter-spacing: 3px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        header h1 {
+            font-family: Georgia, serif;
+            font-size: 52px;
+            color: var(--primary);
+            margin: 10px 0;
+        }
+
+        header h2 {
+            margin: 0;
+            color: var(--secondary);
+            font-size: 23px;
+            font-weight: 500;
+        }
+
+        .hero-description {
+            color: var(--muted);
+            max-width: 650px;
+            margin: 15px auto;
+        }
+
+        .profile-buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 25px;
+        }
+
+        .btn {
+            padding: 12px 22px;
+            border-radius: 7px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .btn-primary {
+            color: white;
+            background: var(--primary);
+        }
+
+        .btn-outline {
+            color: var(--primary);
+            border: 1px solid var(--primary);
+            background: white;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 15px #173b7018;
+        }
+
+        /* MAIN CONTENT */
+
+        main {
+            max-width: 1150px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 35px;
+            margin-bottom: 28px;
+            box-shadow: 0 4px 18px rgba(0,0,0,0.035);
+        }
+
+        .section-title {
+            color: var(--primary);
+            font-family: Georgia, serif;
+            font-size: 30px;
+            margin: 0 0 25px;
+            padding-bottom: 13px;
+            border-bottom: 2px solid #edf1f7;
+        }
+
+        h3 {
+            color: var(--primary);
+            font-size: 20px;
+        }
+
+        p {
+            margin: 10px 0;
+        }
+
+        /* ACADEMIC PROFILE */
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+            margin-top: 25px;
+        }
+
+        .info-card {
+            background: #f7faff;
+            border: 1px solid var(--border);
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .info-card span {
+            color: var(--muted);
+            font-size: 13px;
+            display: block;
+        }
+
+        .info-card strong {
+            color: var(--primary);
+        }
+
+        .timeline {
+            border-left: 4px solid var(--secondary);
+            padding: 5px 20px;
+            margin: 22px 0;
+        }
+
+        .timeline p {
+            color: var(--muted);
+            margin: 3px 0;
+        }
+
+        /* RESEARCH SECTION */
+
+        .research-title {
+            background: #edf5ff;
+            border-left: 5px solid var(--primary);
+            padding: 22px;
+            border-radius: 8px;
+        }
+
+        .research-title small {
+            color: var(--secondary);
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .research-title h3 {
+            margin: 8px 0;
+        }
+
+        .objective {
+            background: #f8fafc;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 20px;
+            margin: 14px 0;
+        }
+
+        .objective-label {
+            font-size: 13px;
+            color: var(--accent);
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        /* PUBLICATION CARDS */
+
+        .publication-card {
+            padding: 22px;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            margin: 15px 0;
+            background: #fafcff;
+        }
+
+        .publication-card h3 {
+            font-size: 18px;
+            margin: 8px 0;
+        }
+
+        .publication-card a {
+            color: var(--secondary);
+            text-decoration: none;
+            overflow-wrap: anywhere;
+        }
+
+        .publication-type {
+            display: inline-block;
+            padding: 4px 12px;
+            background: #e7effa;
+            color: var(--primary);
+            font-size: 12px;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+
+        .status-message {
+            color: var(--muted);
+            background: #f2f6fb;
+            padding: 16px;
+            border-radius: 7px;
+        }
+
+        /* PROJECTS */
+
+        .project-card {
+            padding: 22px;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            margin: 15px 0;
+        }
+
+        .project-card h3 {
+            margin-top: 0;
+        }
+
+        /* TECHNICAL SKILLS */
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin: 20px 0;
+        }
+
+        .skill {
+            padding: 9px 18px;
+            border: 1px solid #cdddf0;
+            border-radius: 7px;
+            background: #eff6ff;
+            color: var(--primary);
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        /* TABLE */
+
+        .table-wrapper {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 550px;
+            margin-top: 20px;
+        }
+
+        th {
+            background: var(--primary);
+            color: white;
+            text-align: left;
+            padding: 14px;
+        }
+
+        td {
+            padding: 15px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        tr:nth-child(even) {
+            background: #f6f9fd;
+        }
+
+        /* RESEARCH PROFILES */
+
+        .profile-link {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            background: #f8faff;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 20px;
+            margin: 14px 0;
+            text-decoration: none;
+            color: var(--primary);
+            transition: 0.3s;
+        }
+
+        .profile-link:hover {
+            border-color: var(--secondary);
+            background: #edf5ff;
+        }
+
+        .profile-link small {
+            display: block;
+            color: var(--muted);
+            overflow-wrap: anywhere;
+        }
+
+        .profile-link strong {
+            font-size: 17px;
+        }
+
+        .contact-row {
+            border-bottom: 1px solid var(--border);
+            padding: 15px 0;
+        }
+
+        .contact-row strong {
+            display: block;
+            color: var(--primary);
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #15345b;
+            text-align: center;
+            color: #e2e8f0;
+            padding: 35px 20px;
+        }
+
+        footer h3 {
+            color: white;
+            margin: 0;
+        }
+
+        footer p {
+            font-size: 14px;
+        }
+
+        footer a {
+            color: #c8dfff;
+            text-decoration: none;
+        }
+
+        .back-top {
+            position: fixed;
+            bottom: 22px;
+            right: 22px;
+            width: 43px;
+            height: 43px;
+            border-radius: 50%;
+            background: var(--primary);
+            color: white;
+            text-align: center;
+            line-height: 43px;
+            text-decoration: none;
+            box-shadow: 0 4px 15px #0002;
+        }
+
+        /* MOBILE RESPONSIVE DESIGN */
+
+        @media (max-width: 768px) {
+
+            .navbar {
+                padding: 12px 20px;
+                position: relative;
+            }
+
+            nav {
+                gap: 10px 16px;
+            }
+
+            nav a {
+                font-size: 13px;
+            }
+
+            header {
+                padding: 45px 20px;
+            }
+
+            header h1 {
+                font-size: 39px;
+            }
+
+            header h2 {
+                font-size: 19px;
+            }
+
+            main {
+                padding: 0 13px;
+                margin-top: 25px;
+            }
+
+            section {
+                padding: 22px;
+            }
+
+            .section-title {
+                font-size: 25px;
+            }
+
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .profile-link {
+                padding: 16px;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body id="top">
+
+    <!-- NAVIGATION -->
+
+    <div class="navbar">
+
+        <div class="brand">Navya</div>
+
+        <nav>
+
+            <a href="#about">About</a>
+
+            <a href="#research">Research</a>
+
+            <a href="#publications">
+                Publications & Patents
+            </a>
+
+            <a href="#projects">
+                Projects & Skills
+            </a>
+
+            <a href="#workshops">
+                FDPs & Workshops
+            </a>
+
+            <a href="#achievements">
+                Achievements
+            </a>
+
+            <a href="#contact">
+                Profiles & Contact
+            </a>
+
+        </nav>
+
+    </div>
+
+    <div class="accent-line"></div>
+
+    <!-- HERO SECTION -->
+
+    <header>
+
+        <div class="profile-avatar">N</div>
+
+        <p class="overline">
+            ACADEMIC & RESEARCH PORTFOLIO
+        </p>
+
+        <h1>Navya</h1>
+
+        <h2>Ph.D. Scholar</h2>
+
+        <p class="hero-description">
+
+            Dedicated to academic research, continuous
+            learning, scholarly development and
+            meaningful contributions to knowledge
+            through systematic investigation.
+
+        </p>
+
+        <div class="profile-buttons">
+
+            <a class="btn btn-primary"
+               href="https://scholar.google.com/citations?user=IIr1-j8AAAAJ&amp;hl=en"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                Google Scholar
+
+            </a>
+
+            <a class="btn btn-outline"
+               href="https://orcid.org/0009-0000-9512-437X"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                ORCID Profile
+
+            </a>
+
+            <a class="btn btn-outline"
+               href="#research">
+
+                Explore Research
+
+            </a>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <!-- ABOUT SECTION -->
+
+        <section id="about">
+
+            <h2 class="section-title">
+                About & Academic Profile
+            </h2>
+
+            <p>
+
+                I am <strong>Navya</strong>, currently
+                pursuing my Doctor of Philosophy (Ph.D.).
+
+                My academic journey is focused on
+                developing research expertise,
+                exploring relevant research problems
+                and contributing to scholarly knowledge.
+
+            </p>
+
+            <p>
+
+                This portfolio presents my academic
+                background, research activities,
+                publications, professional development
+                and academic achievements.
+
+            </p>
+
+            <div class="info-grid">
+
+                <div class="info-card">
+
+                    <span>Academic Status</span>
+
+                    <strong>Ph.D. Scholar</strong>
+
+                </div>
+
+                <div class="info-card">
+
+                    <span>Researcher Name</span>
+
+                    <strong>Navya</strong>
+
+                </div>
+
+                <div class="info-card">
+
+                    <span>ORCID Identifier</span>
+
+                    <strong>0009-0000-9512-437X</strong>
+
+                </div>
+
+                <div class="info-card">
+
+                    <span>Academic Institution</span>
+
+                    <strong id="institution">
+                        Details to be updated
+                    </strong>
+
+                </div>
+
+            </div>
+
+            <h3>Academic Qualifications</h3>
+
+            <div class="timeline">
+
+                <strong>
+                    Doctor of Philosophy (Ph.D.)
+                </strong>
+
+                <p>Currently Pursuing</p>
+
+            </div>
+
+            <div id="education-records"></div>
+
+            <!-- Add confirmed previous degrees here -->
+
+        </section>
+
+        <!-- RESEARCH SECTION -->
+
+        <section id="research">
+
+            <h2 class="section-title">
+                Research Focus & Methodology
+            </h2>
+
+            <div class="research-title">
+
+                <small>Ph.D. RESEARCH TITLE</small>
+
+                <h3>
+                    Research title to be updated
+                    following approval
+                </h3>
+
+            </div>
+
+            <h3>Research Interests</h3>
+
+            <p id="research-interests">
+
+                Approved research interests will
+                be updated in this section.
+
+            </p>
+
+            <h3>Research Objectives</h3>
+
+            <!-- Replace these messages with approved
+                 objectives from the research proposal. -->
+
+            <div class="objective">
+
+                <span class="objective-label">
+                    OBJECTIVE 01
+                </span>
+
+                <p>
+                    Approved research objective
+                    to be updated.
+                </p>
+
+            </div>
+
+            <div class="objective">
+
+                <span class="objective-label">
+                    OBJECTIVE 02
+                </span>
+
+                <p>
+                    Approved research objective
+                    to be updated.
+                </p>
+
+            </div>
+
+            <div class="objective">
+
+                <span class="objective-label">
+                    OBJECTIVE 03
+                </span>
+
+                <p>
+                    Approved research objective
+                    to be updated.
+                </p>
+
+            </div>
+
+            <h3>Proposed Research Methodology</h3>
+
+            <p>
+
+                Research methodology and experimental
+                details will be updated after approval
+                for public dissemination.
+
+            </p>
+
+            <h3>Expected Research Contribution</h3>
+
+            <p>
+
+                Approved details regarding the expected
+                scholarly contribution and practical
+                significance will be updated as the
+                research progresses.
+
+            </p>
+
+        </section>
+
+        <!-- PUBLICATIONS SECTION -->
+
+        <section id="publications">
+
+            <h2 class="section-title">
+                Publications & Patents
+            </h2>
+
+            <p>
+
+                Public scholarly records associated
+                with my research profiles.
+
+            </p>
+
+            <div class="profile-buttons">
+
+                <a class="btn btn-primary"
+                   href="https://scholar.google.com/citations?user=IIr1-j8AAAAJ&amp;hl=en"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    View Google Scholar Publications
+
+                </a>
+
+                <a class="btn btn-outline"
+                   href="https://orcid.org/0009-0000-9512-437X"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    View ORCID Publications
+
+                </a>
+
+            </div>
+
+            <h3>Journal Publications</h3>
+
+            <div id="journal-publications">
+
+                <p class="status-message">
+                    Loading public publication records...
+                </p>
+
+            </div>
+
+            <h3>Conference Publications</h3>
+
+            <div id="conference-publications">
+
+                <p class="status-message">
+                    Loading public conference records...
+                </p>
+
+            </div>
+
+            <h3>Other Scholarly Publications</h3>
+
+            <div id="other-publications">
+
+                <p class="status-message">
+                    Loading public scholarly records...
+                </p>
+
+            </div>
+
+            <h3>Patents</h3>
+
+            <div id="patent-publications">
+
+                <p class="status-message">
+                    Patent details will be updated
+                    when verified.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- RESEARCH PROJECTS -->
+
+        <section id="projects">
+
+            <h2 class="section-title">
+                Research Projects & Technical Skills
+            </h2>
+
+            <h3>Ongoing Research</h3>
+
+            <div class="project-card">
+
+                <span class="publication-type">
+                    ONGOING
+                </span>
+
+                <h3>Doctoral Research</h3>
+
+                <p>
+
+                    <strong>Programme:</strong>
+                    Doctor of Philosophy
+
+                </p>
+
+                <p>
+
+                    <strong>Status:</strong>
+                    Currently pursuing
+
+                </p>
+
+                <p>
+
+                    Further details will be added
+                    following academic approval.
+
+                </p>
+
+            </div>
+
+            <h3>Other Research Projects</h3>
+
+            <p>
+
+                Confirmed research project details
+                will be updated in this section.
+
+            </p>
+
+            <h3>Technical & Research Skills</h3>
+
+            <p>
+
+                Verified technical competencies
+                and research tools will be added.
+
+            </p>
+
+            <!-- Example skill format:
+
+            <div class="skills">
+                <span class="skill">Python</span>
+                <span class="skill">Machine Learning</span>
+            </div>
+
+            Add only skills actually possessed
+            by the researcher.
+
+            -->
+
+            <h3>Certifications</h3>
+
+            <p>
+
+                Verified certification details
+                will be updated.
+
+            </p>
+
+        </section>
+
+        <!-- FDP AND WORKSHOPS -->
+
+        <section id="workshops">
+
+            <h2 class="section-title">
+
+                FDPs, Workshops & Academic Webinars
+
+            </h2>
+
+            <p>
+
+                Academic development activities,
+                faculty development programmes,
+                workshops, seminars and webinars.
+
+            </p>
+
+            <div class="table-wrapper">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>S.No</th>
+
+                            <th>Programme</th>
+
+                            <th>Organisation</th>
+
+                            <th>Date</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+
+                            <td colspan="4">
+
+                                Verified participation
+                                records will be updated.
+
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <!-- ACHIEVEMENTS -->
+
+        <section id="achievements">
+
+            <h2 class="section-title">
+
+                Achievements & Academic Activities
+
+            </h2>
+
+            <p>
+
+                Verified academic achievements,
+                recognitions, awards and professional
+                activities will be updated periodically.
+
+            </p>
+
+        </section>
+
+        <!-- RESEARCH PROFILES -->
+
+        <section id="contact">
+
+            <h2 class="section-title">
+
+                Research Profiles & Contact
+
+            </h2>
+
+            <a class="profile-link"
+               href="https://scholar.google.com/citations?user=IIr1-j8AAAAJ&amp;hl=en"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <div>
+
+                    <strong>Google Scholar</strong>
+
+                    <small>
+
+                        Research publications,
+                        citations and scholarly impact
+
+                    </small>
+
+                </div>
+
+                <span>↗</span>
+
+            </a>
+
+            <a class="profile-link"
+               href="https://orcid.org/0009-0000-9512-437X"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <div>
+
+                    <strong>ORCID</strong>
+
+                    <small>
+
+                        0009-0000-9512-437X
+
+                    </small>
+
+                </div>
+
+                <span>↗</span>
+
+            </a>
+
+            <a class="profile-link"
+               href="https://github.com/navya"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <div>
+
+                    <strong>GitHub</strong>
+
+                    <small>github.com/navya</small>
+
+                </div>
+
+                <span>↗</span>
+
+            </a>
+
+            <!-- Add verified LinkedIn URL here -->
+
+            <h3>Contact Information</h3>
+
+            <div class="contact-row">
+
+                <strong>Academic Institution</strong>
+
+                <span id="contact-institution">
+
+                    Details to be updated
+
+                </span>
+
+            </div>
+
+            <div class="contact-row">
+
+                <strong>Institutional Email</strong>
+
+                <span>
+
+                    Official email to be updated
+
+                </span>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h3>Navya</h3>
+
+        <p>Academic & Research Portfolio</p>
+
+        <p>
+            Ph.D. Scholar |
+            Research | Academic Development
+        </p>
+
+        <p>
+
+            © <span id="current-year">2026</span>
+            Navya. All Rights Reserved.
+
+        </p>
+
+        <p>
+
+            Portfolio last edited: December 2026
+
+        </p>
+
+        <a href="#top">Back to Top ↑</a>
+
+    </footer>
+
+    <a href="#top"
+       class="back-top"
+       aria-label="Back to top">
+
+        ↑
+
+    </a>
+
+    <!-- ORCID PUBLIC API INTEGRATION -->
+
+    <script>
+
+        const ORCID_ID = "0009-0000-9512-437X";
+
+        const ORCID_API =
+            `https://pub.orcid.org/v3.0/${ORCID_ID}`;
+
+        document.getElementById(
+            "current-year"
+        ).textContent = new Date().getFullYear();
+
+
+        // Create text elements safely
+
+        function createElement(tag, text, className) {
+
+            const element = document.createElement(tag);
+
+            element.textContent = text || "";
+
+            if (className) {
+
+                element.className = className;
+
+            }
+
+            return element;
+
+        }
+
+
+        // Display publication record
+
+        function createPublication(work) {
+
+            const card = document.createElement("article");
+
+            card.className = "publication-card";
+
+            const title =
+                work.title?.title?.value ||
+                "Untitled scholarly record";
+
+            const year =
+                work["publication-date"]?.year?.value ||
+                "Year unavailable";
+
+            const journal =
+                work["journal-title"]?.value || "";
+
+            const type =
+                (work.type || "Scholarly record")
+                .replace(/-/g, " ");
+
+            card.appendChild(
+                createElement(
+                    "span",
+                    type.toUpperCase(),
+                    "publication-type"
+                )
+            );
+
+            card.appendChild(
+                createElement("h3", title)
+            );
+
+            card.appendChild(
+                createElement(
+                    "p",
+                    [journal, year].filter(Boolean).join(" | ")
+                )
+            );
+
+            const identifiers =
+                work["external-ids"]?.["external-id"] || [];
+
+            const doi = identifiers.find(
+                item => item["external-id-type"] === "doi"
+            );
+
+            if (doi && doi["external-id-value"]) {
+
+                const link = document.createElement("a");
+
+                link.href =
+                    "https://doi.org/" +
+                    doi["external-id-value"];
+
+                link.textContent =
+                    "DOI: " + doi["external-id-value"];
+
+                link.target = "_blank";
+
+                link.rel = "noopener noreferrer";
+
+                card.appendChild(link);
+
+            } else if (work.url?.value) {
+
+                try {
+
+                    const url = new URL(work.url.value);
+
+                    if (["https:", "http:"].includes(url.protocol)) {
+
+                        const link =
+                            document.createElement("a");
+
+                        link.href = url.href;
+
+                        link.textContent =
+                            "View Publication ↗";
+
+                        link.target = "_blank";
+
+                        link.rel = "noopener noreferrer";
+
+                        card.appendChild(link);
+
+                    }
+
+                } catch (error) {
+
+                    console.log("Invalid publication URL");
+
+                }
+
+            }
+
+            return card;
+
+        }
+
+
+        // Show publications in their correct categories
+
+        function displayPublications(containerId, works) {
+
+            const container =
+                document.getElementById(containerId);
+
+            container.replaceChildren();
+
+            if (!works.length) {
+
+                container.appendChild(
+                    createElement(
+                        "p",
+                        "No public records in this category were returned by ORCID.",
+                        "status-message"
+                    )
+                );
+
+                return;
+
+            }
+
+            works.sort((a, b) => {
+
+                const yearA = Number(
+                    a["publication-date"]?.year?.value || 0
+                );
+
+                const yearB = Number(
+                    b["publication-date"]?.year?.value || 0
+                );
+
+                return yearB - yearA;
+
+            });
+
+            works.forEach(work => {
+
+                container.appendChild(
+                    createPublication(work)
+                );
+
+            });
+
+        }
+
+
+        // Fetch public research publications from ORCID
+
+        async function loadPublications() {
+
+            try {
+
+                const response = await fetch(
+                    `${ORCID_API}/works`,
+                    {
+                        headers: {
+                            "Accept": "application/json"
+                        }
+                    }
+                );
+
+                if (!response.ok) {
+
+                    throw new Error(
+                        "Unable to retrieve ORCID works"
+                    );
+
+                }
+
+                const data = await response.json();
+
+                const works = (data.group || [])
+                    .map(group => {
+
+                        const records =
+                            group["work-summary"] || [];
+
+                        return records
+                            .slice()
+                            .sort((a, b) =>
+                                (b["display-index"] || 0) -
+                                (a["display-index"] || 0)
+                            )[0];
+
+                    })
+                    .filter(Boolean);
+
+                const journal = [];
+
+                const conference = [];
+
+                const patents = [];
+
+                const other = [];
+
+                works.forEach(work => {
+
+                    const type = work.type || "";
+
+                    if (type === "journal-article") {
+
+                        journal.push(work);
+
+                    } else if (type.includes("conference")) {
+
+                        conference.push(work);
+
+                    } else if (type === "patent") {
+
+                        patents.push(work);
+
+                    } else {
+
+                        other.push(work);
+
+                    }
+
+                });
+
+                displayPublications(
+                    "journal-publications",
+                    journal
+                );
+
+                displayPublications(
+                    "conference-publications",
+                    conference
+                );
+
+                displayPublications(
+                    "other-publications",
+                    other
+                );
+
+                displayPublications(
+                    "patent-publications",
+                    patents
+                );
+
+            } catch (error) {
+
+                const sections = [
+
+                    "journal-publications",
+
+                    "conference-publications",
+
+                    "other-publications",
+
+                    "patent-publications"
+
+                ];
+
+                sections.forEach(id => {
+
+                    document.getElementById(id)
+                        .replaceChildren(
+                            createElement(
+                                "p",
+                                "Automatic records are currently unavailable. Please visit the linked Google Scholar or ORCID profile.",
+                                "status-message"
+                            )
+                        );
+
+                });
+
+            }
+
+        }
+
+
+        // Retrieve public research keywords
+
+        async function loadResearchInterests() {
+
+            try {
+
+                const response = await fetch(
+                    `${ORCID_API}/keywords`,
+                    {
+                        headers: {
+                            "Accept": "application/json"
+                        }
+                    }
+                );
+
+                if (!response.ok) return;
+
+                const data = await response.json();
+
+                const keywords = (data.keyword || [])
+                    .map(item => item.content)
+                    .filter(Boolean);
+
+                if (keywords.length) {
+
+                    document.getElementById(
+                        "research-interests"
+                    ).textContent = keywords.join(" | ");
+
+                }
+
+            } catch (error) {
+
+                console.log(
+                    "Public research keywords unavailable."
+                );
+
+            }
+
+        }
+
+
+        // Retrieve public institutional affiliations
+
+        async function loadAffiliation() {
+
+            try {
+
+                const response = await fetch(
+                    `${ORCID_API}/educations`,
+                    {
+                        headers: {
+                            "Accept": "application/json"
+                        }
+                    }
+                );
+
+                if (!response.ok) return;
+
+                const data = await response.json();
+
+                const records =
+                    (data["affiliation-group"] || [])
+                    .flatMap(group =>
+                        group.summaries || []
+                    )
+                    .map(item =>
+                        item["education-summary"]
+                    )
+                    .filter(Boolean);
+
+                const educationContainer =
+                    document.getElementById(
+                        "education-records"
+                    );
+
+                records.forEach(record => {
+
+                    const organisation =
+                        record.organization?.name || "";
+
+                    const role =
+                        record["role-title"] || "";
+
+                    const department =
+                        record["department-name"] || "";
+
+                    const start =
+                        record["start-date"]?.year?.value || "";
+
+                    const end =
+                        record["end-date"]?.year?.value || "";
+
+                    if (role || organisation) {
+
+                        const row =
+                            document.createElement("div");
+
+                        row.className = "timeline";
+
+                        row.appendChild(
+                            createElement(
+                                "strong",
+                                role || "Education"
+                            )
+                        );
+
+                        row.appendChild(
+                            createElement(
+                                "p",
+                                organisation
+                            )
+                        );
+
+                        row.appendChild(
+                            createElement(
+                                "p",
+                                department
+                            )
+                        );
+
+                        row.appendChild(
+                            createElement(
+                                "p",
+                                [start, end]
+                                .filter(Boolean)
+                                .join(" – ")
+                            )
+                        );
+
+                        educationContainer.appendChild(row);
+
+                    }
+
+                });
+
+                const doctorate = records.find(record => {
+
+                    const role =
+                        (record["role-title"] || "")
+                        .toLowerCase();
+
+                    return !record["end-date"] &&
+                        (
+                            role.includes("phd") ||
+                            role.includes("ph.d") ||
+                            role.includes("doctor")
+                        );
+
+                });
+
+                if (doctorate?.organization?.name) {
+
+                    const institution =
+                        doctorate.organization.name;
+
+                    document.getElementById(
+                        "institution"
+                    ).textContent = institution;
+
+                    document.getElementById(
+                        "contact-institution"
+                    ).textContent = institution;
+
+                }
+
+            } catch (error) {
+
+                console.log(
+                    "Public academic details unavailable."
+                );
+
+            }
+
+        }
+
+
+        // Load public research information
+
+        loadPublications();
+
+        loadResearchInterests();
+
+        loadAffiliation();
+
+    </script>
+
+</body>
+
+</html>
